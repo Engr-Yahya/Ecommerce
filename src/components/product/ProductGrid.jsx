@@ -13,13 +13,13 @@ import {
   Zap,
   X
 } from 'lucide-react';
-import { useCart } from '../cart/ShoppingCart';
+import { UseCart } from '../hooks/UseCart';
 
 // Enhanced ProductCard Component with Navigation
 function ProductCard({ product, viewMode = 'grid', onProductClick, onQuickView }) {
   const [isWishlisted, setIsWishlisted] = useState(false);
   const [addingToCart, setAddingToCart] = useState(false);
-  const { addToCart } = useCart();
+  const { addToCart } = UseCart();
 
   const handleWishlistToggle = (e) => {
     e.stopPropagation(); // Prevent product click when clicking wishlist
@@ -288,7 +288,7 @@ function ProductCard({ product, viewMode = 'grid', onProductClick, onQuickView }
 // Quick View Modal Component
 function QuickViewModal({ product, isOpen, onClose }) {
   const [selectedImage, setSelectedImage] = useState(0);
-  const { addToCart } = useCart();
+  const { addToCart } = UseCart();
 
   if (!isOpen || !product) return null;
 

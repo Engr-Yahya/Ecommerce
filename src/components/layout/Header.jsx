@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { Search, ShoppingCart, User, Menu, X, Heart } from 'lucide-react';
-import { useCart } from '../cart/ShoppingCart'; 
+import { UseCart } from '../hooks/UseCart'; 
 
 function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const { getCartItemsCount, setIsCartOpen } = useCart(); // Use cart context
+  const { getCartItemsCount, setIsCartOpen } = UseCart(); // Use cart context
 
   const handleCartClick = () => {
     setIsCartOpen(true); // Open cart sidebar

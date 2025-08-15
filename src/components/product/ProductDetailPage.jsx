@@ -21,7 +21,7 @@ import {
   ChevronDown,
   ChevronUp
 } from 'lucide-react';
-import { useCart } from '../cart/ShoppingCart';
+import { UseCart } from '../hooks/UseCart';
 
 // Product Detail Page Component
 function ProductDetailPage({ productId = 1 }) {
@@ -36,7 +36,7 @@ function ProductDetailPage({ productId = 1 }) {
   const [showAllReviews, setShowAllReviews] = useState(false);
   const [addingToCart, setAddingToCart] = useState(false);
   
-  const { addToCart } = useCart();
+  const { addToCart } = UseCart();
 
   // Sample product data (in real app, this would come from API)
   const sampleProduct = {
